@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{% assign essays = site.categories['essays'] %}
+{% assign reviews = site.categories['book-reviews'] %}
+
+<h2>Essays</h2>
+{% include post-list.html posts=essays %}
+
+<h2>Book reviews</h2>
+{% include post-list.html posts=reviews %}

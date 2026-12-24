@@ -1,0 +1,21 @@
+# Change these two lines to whatever you like.
+title: uiialnobbrde
+description: Essays and book reviews.
+
+url: https://uiialnobbrde.github.io
+timezone: America/Toronto
+permalink: /:categories/:title/
+
+plugins:
+  - jekyll-feed
+
+# Every post uses the post layout, so you don't need to say so in each file.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
