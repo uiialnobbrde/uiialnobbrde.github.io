@@ -11,6 +11,18 @@
   {% feed_meta %}
 </head>
 <body>
+  <div id="binary-bg" aria-hidden="true"></div>
+  <script>
+    (function() {
+      var el = document.getElementById('binary-bg');
+      var chars = '';
+      var len = Math.ceil((window.innerWidth * window.innerHeight) / 8);
+      for (var i = 0; i < len; i++) {
+        chars += (Math.random() > 0.5 ? '1' : '0') + ' ';
+      }
+      el.textContent = chars;
+    })();
+  </script>
   <div class="page-wrapper">
     <header>
       <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
