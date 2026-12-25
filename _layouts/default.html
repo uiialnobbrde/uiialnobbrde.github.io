@@ -11,16 +11,24 @@
   {% feed_meta %}
 </head>
 <body>
-  <header>
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-    <nav>
-      <a href="{{ '/essays/' | relative_url }}">Essays</a>
-      <a href="{{ '/book-reviews/' | relative_url }}">Book Dissections</a>
-      <a href="{{ '/research/' | relative_url }}">Research</a>
-    </nav>
-  </header>
-  <main>
+  <div class="elliptic-curve" aria-hidden="true">
+    <svg viewBox="0 0 800 600" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M800,80 C650,80 580,180 540,300 C500,420 480,520 300,520 C180,520 120,440 120,350 C120,260 180,180 280,180 C380,180 420,260 420,350 C420,440 380,520 280,520" stroke="#000" stroke-width="1.5" fill="none" opacity="0.18"/>
+      <path d="M800,90 C660,90 590,190 550,310 C510,430 490,530 310,530 C190,530 130,450 130,360 C130,270 190,190 290,190 C390,190 430,270 430,360 C430,450 390,530 290,530" stroke="#000" stroke-width="0.8" fill="none" opacity="0.08"/>
+    </svg>
+  </div>
+  <div class="page-wrapper">
+    <header>
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      <nav>
+        <a href="{{ '/essays/' | relative_url }}">Essays</a>
+        <a href="{{ '/book-reviews/' | relative_url }}">Book Dissections</a>
+        <a href="{{ '/research/' | relative_url }}">Research</a>
+      </nav>
+    </header>
+    <main>
 {{ content }}
-  </main>
+    </main>
+  </div>
 </body>
 </html>
