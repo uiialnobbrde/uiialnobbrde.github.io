@@ -23,70 +23,42 @@ body {
   position: relative;
 }
 
-/* --- Binary / crypto texture background --- */
+/* --- Binary noise background --- */
 
 body::before {
   content:
-    "01001010 11010010 01110100 00101101 10110100 01011010 "
-    "ENCRYPT  HASH     VERIFY   SIGN     DECODE   FACTOR  "
-    "11001101 00110110 10101011 01010100 11100011 00011100 "
-    "MODULAR  PRIME    LATTICE  GALOIS   ABELIAN  TORSION "
-    "01110010 10001101 01010101 11001010 00110111 10100100 "
-    "CIPHER   NONCE    SCALAR   FIELD    KERNEL   RESIDUE "
-    "10110001 01001110 11010011 00101001 10010110 01101011 "
-    "P256     ECDSA    SHA256   RSA4096  ZKPROOF  COMMIT  "
-    "00101110 10110100 01001011 11010001 00110010 10101110 "
-    "ENTROPY  ORACLE   WITNESS  TRAPDOOR DISCRETE LOGARIT "
-    "11010100 01100011 10010110 01011001 11001010 00111011 "
-    "ISOGENY  ENDMRPH  DIVISOR  WEIERST  JACOBIAN MORDELL "
-    "01001010 11010010 01110100 00101101 10110100 01011010 "
-    "ENCRYPT  HASH     VERIFY   SIGN     DECODE   FACTOR  "
-    "11001101 00110110 10101011 01010100 11100011 00011100 "
-    "MODULAR  PRIME    LATTICE  GALOIS   ABELIAN  TORSION "
-    "01110010 10001101 01010101 11001010 00110111 10100100 "
-    "CIPHER   NONCE    SCALAR   FIELD    KERNEL   RESIDUE "
-    "10110001 01001110 11010011 00101001 10010110 01101011 "
-    "P256     ECDSA    SHA256   RSA4096  ZKPROOF  COMMIT  "
-    "00101110 10110100 01001011 11010001 00110010 10101110 "
-    "ENTROPY  ORACLE   WITNESS  TRAPDOOR DISCRETE LOGARIT "
-    "11010100 01100011 10010110 01011001 11001010 00111011 "
-    "ISOGENY  ENDMRPH  DIVISOR  WEIERST  JACOBIAN MORDELL "
-    "01001010 11010010 01110100 00101101 10110100 01011010 "
-    "ENCRYPT  HASH     VERIFY   SIGN     DECODE   FACTOR  "
-    "11001101 00110110 10101011 01010100 11100011 00011100 "
-    "MODULAR  PRIME    LATTICE  GALOIS   ABELIAN  TORSION ";
+    "1 0 0 1 1 0 1 0 0 1 0 1 1 1 0 0 1 0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 1 0 1 0 1 0 0 1 1 0 1 1 0 0 1 0 1 "
+    "0 1 1 0 0 1 0 1 1 0 1 1 0 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 0 1 0 "
+    "1 1 0 1 0 0 1 0 1 1 0 0 1 1 0 1 0 1 0 0 1 0 1 1 0 1 0 0 1 1 0 0 1 0 1 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 "
+    "0 0 1 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 "
+    "1 0 1 1 0 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 1 0 1 0 0 1 0 1 1 0 1 0 1 0 0 1 1 0 0 1 0 1 1 0 1 0 0 1 1 "
+    "0 1 0 0 1 1 0 1 0 1 0 0 1 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 1 0 1 0 "
+    "1 0 0 1 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 1 0 1 1 0 1 0 0 1 1 0 0 1 0 1 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 1 "
+    "0 1 1 0 1 0 0 1 1 0 1 0 0 1 0 1 1 0 0 1 0 1 1 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 1 0 1 0 0 1 0 1 1 0 0 "
+    "1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 0 1 1 0 1 0 0 1 1 0 1 0 1 0 0 1 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 1 1 0 1 "
+    "0 1 1 0 0 1 0 1 0 0 1 1 0 1 0 1 1 0 1 0 0 1 0 1 1 0 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 1 0 0 1 0 1 1 0 "
+    "1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 1 0 1 0 0 1 0 1 1 0 1 0 1 0 0 1 1 0 0 1 0 1 0 1 1 0 1 0 1 1 0 0 1 0 1 "
+    "0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 0 1 0 1 1 0 1 0 "
+    "1 1 0 0 1 0 1 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 1 0 1 1 0 1 0 0 1 1 0 1 0 1 0 0 1 0 1 1 0 0 1 1 0 1 0 1 "
+    "0 0 1 1 0 1 0 1 0 0 1 0 1 1 0 0 1 1 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 "
+    "1 0 1 0 0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 1 0 0 1 0 1 1 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 1 1 0 "
+    "0 1 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 1 0 1 0 1 0 0 1 0 "
+    "1 0 1 1 0 0 1 1 0 1 0 0 1 0 1 1 0 1 0 1 0 0 1 0 1 1 0 1 0 0 1 1 0 0 1 0 1 0 1 1 0 1 0 1 1 0 0 1 0 1 "
+    "0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 1 0 1 0 0 1 ";
   position: fixed;
   top: 0; left: 0;
-  width: 200%;
-  height: 200%;
+  width: 100%;
+  height: 100%;
   font-family: 'IBM Plex Mono', monospace;
-  font-size: 0.7rem;
-  line-height: 1.8;
-  letter-spacing: 0.25em;
-  word-spacing: 0.5em;
-  color: rgba(0, 0, 0, 0.04);
+  font-size: 1.1rem;
+  line-height: 2;
+  letter-spacing: 0.15em;
+  color: rgba(0, 0, 0, 0.07);
   white-space: pre-wrap;
   word-break: break-all;
   pointer-events: none;
   z-index: 0;
-}
-
-/* --- Elliptic Curve Background --- */
-
-.elliptic-curve {
-  position: fixed;
-  top: 50%;
-  right: -5%;
-  width: 65%;
-  height: 80%;
-  transform: translateY(-50%);
-  pointer-events: none;
-  z-index: 0;
-}
-
-.elliptic-curve svg {
-  width: 100%;
-  height: 100%;
+  overflow: hidden;
 }
 
 /* --- Page Wrapper --- */
@@ -321,6 +293,4 @@ hr {
   .posts time { display: block; }
 
   .hero-quote blockquote { font-size: 1rem; }
-
-  .elliptic-curve { width: 90%; }
 }
