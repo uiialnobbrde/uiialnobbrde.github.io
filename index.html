@@ -1,11 +1,25 @@
 ---
 layout: default
 ---
-{% assign essays = site.categories['essays'] %}
-{% assign reviews = site.categories['book-reviews'] %}
 
-<h2>Essays</h2>
-{% include post-list.html posts=essays %}
+<div class="hero-quote">
+  <span class="ornament">--- * ---</span>
+  <blockquote>
+    "I wish it need not have happened in my time," said Frodo.
+    "So do I," said Gandalf, "and so do all who live to see such times.
+    But that is not for them to decide. All we have to do is decide
+    what to do with the time that is given to us."
+  </blockquote>
+  <span class="speaker">J.R.R. Tolkien, The Fellowship of the Ring</span>
+</div>
 
-<h2>Book reviews</h2>
-{% include post-list.html posts=reviews %}
+<div class="sections">
+  <a class="section-link" href="{{ '/essays/' | relative_url }}">
+    <h2>Essays</h2>
+    <div class="section-sub">Reflections & musings</div>
+  </a>
+  <a class="section-link" href="{{ '/book-reviews/' | relative_url }}">
+    <h2>Book Dissections</h2>
+    <div class="section-sub">Into the depths of the page</div>
+  </a>
+</div>
